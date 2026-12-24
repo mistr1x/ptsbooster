@@ -1,0 +1,11 @@
+rust-app/target/
+studio/node_modules/
+__pycache__/
+*.log
+*.err
+*.pcm
+*.png
+graphify-out/graph.html
+
+studio/native/target/
+rust-app/target/
