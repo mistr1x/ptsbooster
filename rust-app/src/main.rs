@@ -148,6 +148,12 @@ mod tests{
  let due=rows(&game.s["times"]).filter(|v|v["actual"].is_null()).collect::<Vec<_>>();
  assert_eq!(due.len(),1);assert_eq!(due[0]["key"],"manta");assert_eq!(due[0]["left"],db.items["manta"]["cost"]);
  }
+ #[test]fn finished_boots_variants_are_owned(){
+ let db=Db::load();let mut game=Game::default();let mut d=sample();let o=Settings::default();
+ d["items"]=json!({"slot0":{"name":"item_power_treads_agi"}});
+ game.tick(&db,&d,&o,&V::Null);
+ assert_ne!(rows(&game.s["times"]).find(|v|v["actual"].is_null()).map(|v|st(&v["key"])),Some("power_treads"));
+ }
  #[test]fn every_lane_pair(){
  let db=Db::load();let o=Settings::default();let mut d=sample();
  d["minimap"]=json!({"foe":{"team":3,"xpos":1700,"ypos":-3880}});

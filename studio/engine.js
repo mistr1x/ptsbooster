@@ -8,6 +8,7 @@ const roles=['Керри','Мид','Офлейн','Поддержка','Полн
 const plans=['power_treads maelstrom manta black_king_bar butterfly','power_treads cyclone black_king_bar ultimate_scepter shivas_guard','phase_boots blink blade_mail black_king_bar shivas_guard','arcane_boots force_staff glimmer_cape blink lotus_orb','arcane_boots glimmer_cape force_staff guardian_greaves lotus_orb']
 const builds={slark:'power_treads diffusal_blade ultimate_scepter black_king_bar skadi',juggernaut:'phase_boots bfury manta basher butterfly',antimage:'power_treads bfury manta skadi butterfly',phantom_assassin:'power_treads bfury desolator black_king_bar basher',drow_ranger:'power_treads dragon_lance manta hurricane_pike butterfly',axe:'phase_boots blade_mail blink black_king_bar heart',pudge:'phase_boots blink ultimate_scepter black_king_bar shivas_guard'}
 const team=x=>({radiant:2,dire:3,2:2,3:3})[String(x).toLowerCase()]
+const itemKey=x=>String(x||'').replace(/^item_/,'').replace(/_(agi|int|str|active)$/,'')
 const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y)
 function cost(k,bag){
  const i=bag.indexOf(k)
@@ -78,7 +79,7 @@ class Match{
   const path=normal&&Number.isFinite(me.x)&&Number.isFinite(me.y)&&h.alive&&t>=50?route(me,visible,this.used,t,h.level):[]
   const spots=normal?spotsDB.filter(v=>v.team===side&&!wards.some(w=>w.team===side&&dist(w,v)<1250)&&!foes.some(f=>dist(f,v)<1700)).sort((a,b)=>dist(me,a)-dist(me,b)).slice(0,2):[]
   const gank=normal&&role>0&&hp>=60&&mp>=30&&h.alive?foes.find(v=>Math.abs(v.x+v.y)<1500&&dist(v,me)<4600&&dist(v,me)>1100&&visible.some(u=>u.team===side&&dist(u,v)<1400)&&!foes.some(other=>other!==v&&dist(v,other)<1500)):null
-  const bag=Object.values(d.items||{}).map(v=>v.name?.replace(/^item_/,'')).filter(Boolean)
+  const bag=Object.values(d.items||{}).map(v=>itemKey(v.name)).filter(k=>db[k])
   bag.forEach(k=>this.owned.add(k))
   if(bag.includes('aegis'))this.aegis??=t
   else this.aegis=null

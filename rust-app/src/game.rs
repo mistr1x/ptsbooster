@@ -6,6 +6,11 @@ pub fn st(v:&V)->&str{v.as_str().unwrap_or("")}
 pub fn rows(v:&V)->impl Iterator<Item=&V>{v.as_array().into_iter().flatten().chain(v.as_object().into_iter().flat_map(|x|x.values()))}
 pub fn clock(t:i32)->String{format!("{}{}:{:02}",if t<0{"−"}else{""},t.abs()/60,t.abs()%60)}
 pub fn short(k:&str)->&str{k.trim_start_matches("npc_dota_hero_")}
+fn item_key(k:&str)->String{
+ let k=k.trim().trim_start_matches("item_");
+ for suffix in ["_agi","_int","_str","_active"]{if let Some(v)=k.strip_suffix(suffix){return v.to_owned()}}
+ k.to_owned()
+}
 fn team(v:&V)->i32{match st(v){"radiant"|"2"=>2,"dire"|"3"=>3,_=>n(v)}}
 fn dist(a:&V,b:&V)->i32{((n(&a["x"])-n(&b["x"])) as f32).hypot((n(&a["y"])-n(&b["y"])) as f32) as i32}
 pub struct Db{pub duels:V,pub heroes:V,pub items:V,pub book:V,pub meta:V,pub rules:V,pub camps:V,pub wards:V,pub ranks:V}
@@ -49,7 +54,7 @@ impl Game{
  walk(self,db,&d["draft"],0,team(&d["player"]["team_name"]))
  }
  fn build(&mut self,db:&Db,d:&V,key:&str,r:usize,t:i32,o:&Settings)->(V,V,String){
- let mut bag=rows(&d["items"]).map(|v|st(&v["name"]).trim_start_matches("item_").to_owned()).collect::<Vec<_>>();
+ let mut bag=rows(&d["items"]).map(|v|item_key(st(&v["name"]))).filter(|k|db.items.get(k).is_some()).collect::<Vec<_>>();
  // Finished items satisfy their full recipe, but consumed parts cannot fund a second item.
  let mut owned=bag.iter().map(String::as_str).collect::<Vec<_>>();
  let mut visited=Set::new();

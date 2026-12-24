@@ -37,6 +37,11 @@ test('danger overrides model candidates, lane snapshot persists',()=>{
 test('purchase uses components once',()=>{
  const bag=['boots'];a.ok(cost('power_treads',bag)<cost('power_treads',[]));a.equal(bag.length,0)
 })
+test('finished boots variants are recognised as owned',()=>{
+ const d=demo(600);d.hero.name='npc_dota_hero_slark';d.items.slot0={name:'item_power_treads_agi'}
+ const s=new Match().tick(d,prefs)
+ a.notEqual(s.buy?.key,'power_treads');a.equal(s.times.find(v=>v.key==='power_treads').actual,600)
+})
 test('pool excludes picked heroes',()=>{
  const pool=['npc_dota_hero_slark','npc_dota_hero_axe']
  a.deepEqual(rank({role:0,pool,ally:[],enemy:[pool[1]]}).map(x=>x.key),[pool[0]])
