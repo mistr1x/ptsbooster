@@ -1,5 +1,10 @@
 rust-app/target/
 studio/node_modules/
+studio/app/
+studio/runtime/
+studio/workfiles/
+studio/vrf/
+perf/minify-original/
 __pycache__/
 *.log
 *.err

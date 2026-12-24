@@ -1,0 +1,10 @@
+[package]
+name = "tempo-vision"
+version = "0.1.0"
+edition = "2021"
+[lib]
+name = "tempo_lane"
+crate-type = ["cdylib"]
+[profile.release]
+opt-level = 3
+strip = true

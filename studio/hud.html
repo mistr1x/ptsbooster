@@ -1,0 +1,10 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="extra.css"><title>Tempo HUD</title></head><body class="hud">
+<div id="radar" class="widget" data-name="Миникарта"></div>
+<div class="panel widget" id="panel" data-name="Тренер"><div class="line"><i class="logo"></i><small id="kind"></small><span class="grow"></span><time id="clock"></time></div><h3 id="tip"></h3><div id="why"></div></div>
+<div class="panel widget" id="shop" data-name="Покупки"><div id="gold" class="line"></div><div id="slotReason"></div><div id="times"></div></div>
+<div class="panel widget" id="enemy" data-name="Пропавшие враги"><small>НЕТ ОБЗОРА</small><div id="lost"></div></div>
+<div class="panel widget" id="level" data-name="Прокачка"><small>ПРОКАЧКА</small><div id="skill"></div><div id="talent"></div></div>
+<div class="panel widget" id="neutrals" data-name="Нейтралы"><small id="tier"></small><div id="neutral"></div></div>
+<div id="lineCard" class="widget" data-name="Итог линии"></div><div id="editor" hidden><div class="line"><i class="logo"></i><b>Расстановка</b><button id="close" class="primary">Готово</button></div><p>Перетаскивай блоки мышью. Esc — сохранить и выйти.</p><select id="target"></select><label>Прозрачность<input id="opacity" type="range" min="0" max="100"></label><label>Масштаб<input id="zoom" type="range" min="55" max="160"></label><label>Скрыть блок<input id="hide" type="checkbox"></label><button id="reset">Сбросить позиции</button></div>
+<script src="common.js"></script><script src="guide.js"></script><script src="stats.js"></script><script src="hud.js"></script></body></html>
+

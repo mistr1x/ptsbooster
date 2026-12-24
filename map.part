@@ -1,0 +1,25 @@
+maptab=tab('Карта')
+label(maptab,'Схема GSI   /   Radiant — зелёный, Dire — красный, неизвестно — серый')
+canvas=tk.Canvas(maptab,width=440,height=440,bg=panel,highlightthickness=0);canvas.pack()
+seen={}
+def drawmap(t):
+    canvas.delete('all')
+    for points in [(24,416,24,24,416,24),(24,416,416,24),(24,416,416,416,416,24)]:
+        canvas.create_line(*points,fill='#435566',width=4)
+    canvas.create_line(0,0,440,440,fill='#254965',width=14)
+    for v in state.get('minimap',{}).values():
+        if not isinstance(v,dict):continue
+        n=v.get('name','')
+        if not isinstance(n,str) or not (n in names or 'ward' in n):continue
+        if not all(isinstance(v.get(k),(float,int)) for k in ('xpos','ypos')):continue
+        x,y=220+v['xpos']/38,220-v['ypos']/38
+        team=str(v.get('team','')).lower()
+        color=mint if team in ('2','radiant') else '#ff857d' if team in ('3','dire') else '#bcc7d7'
+        if n in names:seen[n]=(x,y,t,color)
+        else:canvas.create_rectangle(x-4,y-4,x+4,y+4,fill=color)
+    for n,(x,y,when,c) in seen.items():
+        age=t-when
+        if 0<=age<=30:
+            canvas.create_oval(x-5,y-5,x+5,y+5,fill=c if not age else panel,outline=c)
+            canvas.create_text(x,y-13,text=names[n]+(f' {age}с' if age else ''),fill=c)
+label(maptab,'Квадраты — варды. Время у героя показывает давность последней отметки.')

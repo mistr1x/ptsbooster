@@ -1,0 +1,3685 @@
+====0====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 5440.0, 2560.0, 256.0 ]
+angles                         [ 0.0, 120.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "56069:0:18043"
+
+====1====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004b.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         52.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1122
+origin                         [ 5568.0, 2560.0, 256.0 ]
+angles                         [ 0.0, 84.999985, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "56071:0:18030"
+
+====2====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 5696.0, 2560.0, 256.0 ]
+angles                         [ 0.0, 45.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "56073:0:18043"
+
+====3====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 6976.0, 2624.0, 256.0 ]
+angles                         [ 0.0, 277.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "56390:0:18056"
+
+====4====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 7104.0, 2624.0, 256.0 ]
+angles                         [ 0.0, 154.999954, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "56392:0:18056"
+
+====5====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 6976.0, 2752.0, 256.0 ]
+angles                         [ 0.0, 60.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "56984:0:18043"
+
+====6====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 7104.0, 2752.0, 256.0 ]
+angles                         [ 0.0, 172.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "56986:0:18056"
+
+====7====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 4800.0, 2816.0, 256.0 ]
+angles                         [ 0.0, 0.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "57247:0:18043"
+
+====8====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 4672.0, 2880.0, 256.0 ]
+angles                         [ 0.0, 180.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "57542:0:18043"
+
+====9====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 6976.0, 2880.0, 256.0 ]
+angles                         [ 0.0, 39.999992, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "57578:0:18016"
+
+====10====
+intensity                      1.5
+radius                         360.0
+lightcolor                     [ 253, 56, 72 ]
+target                         ""
+spawnflags                     1
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+vscripts                       ""
+targetname                     ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+classname                      "env_deferred_light_client_only"
+compile_source_id              888
+origin                         [ 7066.165039, 2872.112305, 384.0 ]
+angles                         [ 0.0, 159.999985, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "57578:1:13005"
+
+====11====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 7104.0, 2880.0, 256.0 ]
+angles                         [ 0.0, 99.999985, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "57580:0:18056"
+
+====12====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 7104.0, 2880.0, 260.0 ]
+angles                         [ 0.0, 99.999985, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "57580:2:11268"
+
+====13====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004b.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         52.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1122
+origin                         [ 6976.0, 3008.0, 256.0 ]
+angles                         [ 0.0, 19.999996, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "58172:0:18030"
+
+====14====
+intensity                      1.5
+radius                         360.0
+lightcolor                     [ 253, 56, 72 ]
+target                         ""
+spawnflags                     1
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+vscripts                       ""
+targetname                     ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+classname                      "env_deferred_light_client_only"
+compile_source_id              888
+origin                         [ 7058.029297, 2969.749023, 384.0 ]
+angles                         [ 0.0, 139.999985, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "58172:1:13005"
+
+====15====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 7104.0, 3072.0, 256.0 ]
+angles                         [ 0.0, 272.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "58471:0:18043"
+
+====16====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 6976.0, 3136.0, 256.0 ]
+angles                         [ 0.0, 0.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "58766:0:18056"
+
+====17====
+intensity                      1.5
+radius                         360.0
+lightcolor                     [ 253, 56, 72 ]
+target                         ""
+spawnflags                     1
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+vscripts                       ""
+targetname                     ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+classname                      "env_deferred_light_client_only"
+compile_source_id              888
+origin                         [ 7040.0, 3072.0, 384.0 ]
+angles                         [ 0.0, 120.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "58766:1:13005"
+
+====18====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 7104.0, 3200.0, 256.0 ]
+angles                         [ 0.0, 0.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "59065:0:18056"
+
+====19====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 7104.0, 3200.0, 260.0 ]
+angles                         [ 0.0, 0.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "59065:2:11268"
+
+====20====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 6912.0, 3264.0, 256.0 ]
+angles                         [ 0.0, 19.999996, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "59359:0:18043"
+
+====21====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004b.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         52.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1122
+origin                         [ 7104.0, 3328.0, 256.0 ]
+angles                         [ 0.0, 195.000046, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "59659:0:18030"
+
+====22====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 7104.0, 3328.0, 260.0 ]
+angles                         [ 0.0, 195.000046, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "59659:2:11268"
+
+====23====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 5504.0, 3456.0, 256.0 ]
+angles                         [ 0.0, 122.499969, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "60228:0:18056"
+
+====24====
+intensity                      1.5
+radius                         360.0
+lightcolor                     [ 253, 56, 72 ]
+target                         ""
+spawnflags                     1
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+vscripts                       ""
+targetname                     ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+classname                      "env_deferred_light_client_only"
+compile_source_id              888
+origin                         [ 5523.589844, 3544.364258, 384.0 ]
+angles                         [ 0.0, 242.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "60228:1:13005"
+
+====25====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 5504.0, 3456.0, 260.0 ]
+angles                         [ 0.0, 122.499969, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "60228:2:11268"
+
+====26====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 7232.0, 3648.0, 256.0 ]
+angles                         [ 0.0, 215.000031, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "61146:0:18016"
+
+====27====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 7296.0, 3776.0, 256.0 ]
+angles                         [ 0.0, 17.499998, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "61741:0:18056"
+
+====28====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 7296.0, 3776.0, 260.0 ]
+angles                         [ 0.0, 17.499998, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "61741:2:11268"
+
+====29====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 7104.0, 3840.0, 256.0 ]
+angles                         [ 0.0, 77.499977, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "62035:0:18016"
+
+====30====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 7232.0, 4032.0, 256.0 ]
+angles                         [ 0.0, 115.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "62928:0:18016"
+
+====31====
+interactExclude                ""
+interactWith                   ""
+interactAs                     ""
+AnimationLoopMode              "ANIM_LOOP_MODE_USE_SEQUENCE_SETTINGS"
+BreakableContentsParticleOverride resource_name:""
+BreakableContentsPropGroupOverride ""
+BreakableContentsType          "BC_DEFAULT"
+burstlocation                  ""
+burstscale                     100.0
+NoInterpolate                  false
+IdleAnimationLoopMode          "ANIM_LOOP_MODE_NOT_LOOPING"
+IdleAnim                       ""
+StartingAnimationLoopMode      "ANIM_LOOP_MODE_USE_SEQUENCE_SETTINGS"
+StartingAnim                   ""
+add_modifier                   ""
+add_attribute                  ""
+suppress_anim_event_sounds     false
+glowteam                       -1
+object_culling                 0
+clientSideEntity               0
+rendertocubemaps               false
+avelocity                      ""
+velocity                       ""
+is_banner                      "0"
+randomizecycle                 false
+lightgroup                     ""
+targetname                     ""
+parentname                     ""
+parentAttachmentName           ""
+local.origin                   [ 0.0, 0.0, 0.0 ]
+local.angles                   [ 0.0, 0.0, 0.0 ]
+useLocalOffset                 false
+globalname                     ""
+model                          resource_name:"models/props_teams/logo_dire_small.vmdl"
+skin                           "0"
+body                           "0"
+disableshadows                 0
+vscripts                       ""
+damagefilter                   ""
+ExplodeDamage                  0.0
+ExplodeRadius                  0.0
+PerformanceMode                "0"
+spawnflags                     0
+pressuredelay                  0.0
+mincpulevel                    "0"
+maxcpulevel                    "0"
+mingpulevel                    "0"
+maxgpulevel                    "0"
+disableX360                    "0"
+renderfx                       "0"
+rendermode                     "0"
+renderamt                      255
+rendercolor                    [ 255, 255, 255 ]
+disablereceiveshadows          false
+fademindist                    -1.0
+fademaxdist                    0.0
+fadescale                      "1"
+glowstate                      0
+glowrange                      0
+glowrangemin                   0
+glowcolor                      [ 0, 0, 0 ]
+solid                          0
+disablelowviolence             0
+RandomAnimation                false
+MinAnimTime                    5.0
+MaxAnimTime                    10.0
+SetBodyGroup                   "0"
+LagCompensate                  false
+ScriptedMovement               "0"
+lightingorigin                 ""
+updatechildren                 "0"
+teamnumber                     "3"
+DisableBoneFollowers           "0"
+maxdxlevel                     "0"
+mindxlevel                     "0"
+AnimateOnServer                false
+local.scales                   [ 0.0, 0.0, 0.0 ]
+bodygroups                     ""
+lightmapstatic                 0
+use_animgraph                  false
+CreateNavObstacle              false
+forcenpcexclude                false
+animgraph2_identifier          ""
+classname                      "prop_dynamic_clientside"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1175
+origin                         [ 6332.009766, 4096.083984, 256.0 ]
+angles                         [ 0.0, 270.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "63211:0:12919"
+
+====32====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 7232.0, 4160.0, 256.0 ]
+angles                         [ 0.0, 115.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "63522:0:18016"
+
+====33====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 3840.0, 4352.0, 256.0 ]
+angles                         [ 0.0, 345.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "64360:0:18043"
+
+====34====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 7360.0, 4352.0, 256.0 ]
+angles                         [ 0.0, 345.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "64415:0:18016"
+
+====35====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 7232.0, 4480.0, 256.0 ]
+angles                         [ 0.0, 285.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "65007:0:18016"
+
+====36====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 3456.0, 4544.0, 256.0 ]
+angles                         [ 6.249999, 267.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "65245:0:18016"
+
+====37====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 3456.0, 4544.0, 260.0 ]
+angles                         [ 0.0, 267.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "65245:2:11268"
+
+====38====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 3968.0, 4544.0, 256.0 ]
+angles                         [ 0.0, 185.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "65253:0:18043"
+
+====39====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 3136.0, 4608.0, 256.0 ]
+angles                         [ 0.0, 135.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "65537:0:18043"
+
+====40====
+interactExclude                ""
+interactWith                   ""
+interactAs                     ""
+AnimationLoopMode              "ANIM_LOOP_MODE_USE_SEQUENCE_SETTINGS"
+BreakableContentsParticleOverride resource_name:""
+BreakableContentsPropGroupOverride ""
+BreakableContentsType          "BC_DEFAULT"
+burstlocation                  ""
+burstscale                     100.0
+NoInterpolate                  false
+IdleAnimationLoopMode          "ANIM_LOOP_MODE_NOT_LOOPING"
+IdleAnim                       ""
+StartingAnimationLoopMode      "ANIM_LOOP_MODE_USE_SEQUENCE_SETTINGS"
+StartingAnim                   ""
+add_modifier                   ""
+add_attribute                  ""
+suppress_anim_event_sounds     false
+glowteam                       -1
+object_culling                 0
+clientSideEntity               0
+rendertocubemaps               false
+avelocity                      ""
+velocity                       ""
+is_banner                      "0"
+randomizecycle                 false
+lightgroup                     ""
+targetname                     ""
+parentname                     ""
+parentAttachmentName           ""
+local.origin                   [ 0.0, 0.0, 0.0 ]
+local.angles                   [ 0.0, 0.0, 0.0 ]
+useLocalOffset                 false
+globalname                     ""
+model                          resource_name:"models/props_teams/logo_dire_small.vmdl"
+skin                           "0"
+body                           "0"
+disableshadows                 0
+vscripts                       ""
+damagefilter                   ""
+ExplodeDamage                  0.0
+ExplodeRadius                  0.0
+PerformanceMode                "0"
+spawnflags                     0
+pressuredelay                  0.0
+mincpulevel                    "0"
+maxcpulevel                    "0"
+mingpulevel                    "0"
+maxgpulevel                    "0"
+disableX360                    "0"
+renderfx                       "0"
+rendermode                     "0"
+renderamt                      255
+rendercolor                    [ 255, 255, 255 ]
+disablereceiveshadows          false
+fademindist                    -1.0
+fademaxdist                    0.0
+fadescale                      "1"
+glowstate                      0
+glowrange                      0
+glowrangemin                   0
+glowcolor                      [ 0, 0, 0 ]
+solid                          0
+disablelowviolence             0
+RandomAnimation                false
+MinAnimTime                    5.0
+MaxAnimTime                    10.0
+SetBodyGroup                   "0"
+LagCompensate                  false
+ScriptedMovement               "0"
+lightingorigin                 ""
+updatechildren                 "0"
+teamnumber                     "3"
+DisableBoneFollowers           "0"
+maxdxlevel                     "0"
+mindxlevel                     "0"
+AnimateOnServer                false
+local.scales                   [ 0.0, 0.0, 0.0 ]
+bodygroups                     ""
+lightmapstatic                 0
+use_animgraph                  false
+CreateNavObstacle              false
+forcenpcexclude                false
+animgraph2_identifier          ""
+classname                      "prop_dynamic_clientside"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1175
+origin                         [ 5117.238281, 4610.881348, 256.0 ]
+angles                         [ 0.0, 225.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "65568:0:12919"
+
+====41====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 7232.0, 4672.0, 256.0 ]
+angles                         [ 0.0, 122.499969, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "65898:0:18043"
+
+====42====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 7232.0, 4672.0, 260.0 ]
+angles                         [ 0.0, 122.499969, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "65898:2:11268"
+
+====43====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 3136.0, 4864.0, 256.0 ]
+angles                         [ 4.999999, 152.499954, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "66725:0:18056"
+
+====44====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 7168.0, 4928.0, 256.0 ]
+angles                         [ 0.0, 180.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "67085:0:18043"
+
+====45====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 7168.0, 5056.0, 256.0 ]
+angles                         [ 0.0, 169.999954, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "67679:0:18043"
+
+====46====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004b.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         52.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1122
+origin                         [ 6848.0, 5120.0, 256.0 ]
+angles                         [ 0.0, 345.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "67971:0:18030"
+
+====47====
+intensity                      1.5
+radius                         360.0
+lightcolor                     [ 253, 56, 72 ]
+target                         ""
+spawnflags                     1
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+vscripts                       ""
+targetname                     ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+classname                      "env_deferred_light_client_only"
+compile_source_id              888
+origin                         [ 6893.254883, 5041.616211, 384.0 ]
+angles                         [ 0.0, 104.999992, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "67971:1:13005"
+
+====48====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 6848.0, 5120.0, 260.0 ]
+angles                         [ 0.0, 345.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "67971:2:11268"
+
+====49====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 7296.0, 5120.0, 256.0 ]
+angles                         [ 0.0, 164.999954, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "67978:0:18043"
+
+====50====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 7040.0, 5184.0, 256.0 ]
+angles                         [ 0.0, 87.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "68271:0:18056"
+
+====51====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 7040.0, 5184.0, 260.0 ]
+angles                         [ 0.0, 87.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "68271:2:11268"
+
+====52====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 7168.0, 5184.0, 256.0 ]
+angles                         [ 0.0, 297.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "68273:0:18043"
+
+====53====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 6784.0, 5248.0, 256.0 ]
+angles                         [ 0.0, 67.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "68564:0:18056"
+
+====54====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 7296.0, 5248.0, 256.0 ]
+angles                         [ 0.0, 225.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "68572:0:18043"
+
+====55====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 6912.0, 5312.0, 256.0 ]
+angles                         [ 0.0, 159.999954, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "68863:0:18043"
+
+====56====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 7040.0, 5312.0, 256.0 ]
+angles                         [ 0.0, 159.999954, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "68865:0:18043"
+
+====57====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 7168.0, 5312.0, 256.0 ]
+angles                         [ 0.0, 262.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "68867:0:18043"
+
+====58====
+interactExclude                ""
+interactWith                   ""
+interactAs                     ""
+AnimationLoopMode              "ANIM_LOOP_MODE_USE_SEQUENCE_SETTINGS"
+BreakableContentsParticleOverride resource_name:""
+BreakableContentsPropGroupOverride ""
+BreakableContentsType          "BC_DEFAULT"
+burstlocation                  ""
+burstscale                     100.0
+NoInterpolate                  false
+IdleAnimationLoopMode          "ANIM_LOOP_MODE_NOT_LOOPING"
+IdleAnim                       ""
+StartingAnimationLoopMode      "ANIM_LOOP_MODE_USE_SEQUENCE_SETTINGS"
+StartingAnim                   ""
+add_modifier                   ""
+add_attribute                  ""
+suppress_anim_event_sounds     false
+glowteam                       -1
+object_culling                 0
+clientSideEntity               0
+rendertocubemaps               false
+avelocity                      ""
+velocity                       ""
+is_banner                      "0"
+randomizecycle                 false
+lightgroup                     ""
+targetname                     ""
+parentname                     ""
+parentAttachmentName           ""
+local.origin                   [ 0.0, 0.0, 0.0 ]
+local.angles                   [ 0.0, 0.0, 0.0 ]
+useLocalOffset                 false
+globalname                     ""
+model                          resource_name:"models/props_teams/logo_dire_small.vmdl"
+skin                           "0"
+body                           "0"
+disableshadows                 0
+vscripts                       ""
+damagefilter                   ""
+ExplodeDamage                  0.0
+ExplodeRadius                  0.0
+PerformanceMode                "0"
+spawnflags                     0
+pressuredelay                  0.0
+mincpulevel                    "0"
+maxcpulevel                    "0"
+mingpulevel                    "0"
+maxgpulevel                    "0"
+disableX360                    "0"
+renderfx                       "0"
+rendermode                     "0"
+renderamt                      255
+rendercolor                    [ 255, 255, 255 ]
+disablereceiveshadows          false
+fademindist                    -1.0
+fademaxdist                    0.0
+fadescale                      "1"
+glowstate                      0
+glowrange                      0
+glowrangemin                   0
+glowcolor                      [ 0, 0, 0 ]
+solid                          0
+disablelowviolence             0
+RandomAnimation                false
+MinAnimTime                    5.0
+MaxAnimTime                    10.0
+SetBodyGroup                   "0"
+LagCompensate                  false
+ScriptedMovement               "0"
+lightingorigin                 ""
+updatechildren                 "0"
+teamnumber                     "3"
+DisableBoneFollowers           "0"
+maxdxlevel                     "0"
+mindxlevel                     "0"
+AnimateOnServer                false
+local.scales                   [ 0.0, 0.0, 0.0 ]
+bodygroups                     ""
+lightmapstatic                 0
+use_animgraph                  false
+CreateNavObstacle              false
+forcenpcexclude                false
+animgraph2_identifier          ""
+classname                      "prop_dynamic_clientside"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1175
+origin                         [ 4608.083984, 5763.990234, 256.0 ]
+angles                         [ 0.0, 180.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "70906:0:12919"
+
+====59====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 5824.0, 6208.0, 256.0 ]
+angles                         [ 0.0, 212.500031, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "73004:0:18056"
+
+====60====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004b.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         52.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1122
+origin                         [ 3520.0, 6336.0, 256.0 ]
+angles                         [ 0.0, 74.999977, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "73562:0:18030"
+
+====61====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 5824.0, 6336.0, 256.0 ]
+angles                         [ 0.0, 10.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "73598:0:18043"
+
+====62====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004b.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         52.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1122
+origin                         [ 3392.0, 6400.0, 256.0 ]
+angles                         [ 0.0, 237.500015, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "73857:0:18030"
+
+====63====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 5504.0, 6400.0, 256.0 ]
+angles                         [ 0.0, 142.499985, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "73890:0:18056"
+
+====64====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 5696.0, 6400.0, 256.0 ]
+angles                         [ 0.0, 297.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "73893:0:18056"
+
+====65====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 5824.0, 6464.0, 256.0 ]
+angles                         [ 0.0, 42.499992, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "74192:0:18056"
+
+====66====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 5824.0, 6464.0, 260.0 ]
+angles                         [ 0.0, 42.499992, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "74192:2:11268"
+
+====67====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 4288.0, 6528.0, 256.0 ]
+angles                         [ 0.0, 237.500015, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "74465:0:18016"
+
+====68====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 5248.0, 6528.0, 256.0 ]
+angles                         [ 0.0, 280.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "74480:0:18016"
+
+====69====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 3264.0, 6592.0, 256.0 ]
+angles                         [ 0.0, 205.000031, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "74746:0:18016"
+
+====70====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 5056.0, 6592.0, 256.0 ]
+angles                         [ 0.0, 330.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "74774:0:18043"
+
+====71====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 5504.0, 6592.0, 256.0 ]
+angles                         [ 0.0, 54.999992, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "74781:0:18016"
+
+====72====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 5696.0, 6592.0, 256.0 ]
+angles                         [ 0.0, 220.000015, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "74784:0:18043"
+
+====73====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+vscripts                       ""
+model                          resource_name:"models/props_tree/dire_tree008.vmdl"
+skin                           "0"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         72.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1124
+origin                         [ 5824.0, 6592.0, 256.0 ]
+angles                         [ 0.0, 42.499992, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "74786:0:18056"
+
+====74====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004b.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         52.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1122
+origin                         [ 4288.0, 6656.0, 256.0 ]
+angles                         [ 0.0, 117.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75059:0:18030"
+
+====75====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 4608.0, 6656.0, 256.0 ]
+angles                         [ 0.0, 115.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75064:0:18016"
+
+====76====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 4608.0, 6656.0, 260.0 ]
+angles                         [ 0.0, 115.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75064:2:11268"
+
+====77====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 4864.0, 6656.0, 256.0 ]
+angles                         [ 0.0, 235.000015, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75068:0:18043"
+
+====78====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 5248.0, 6656.0, 256.0 ]
+angles                         [ 0.0, 205.000031, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75074:0:18016"
+
+====79====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 5376.0, 6656.0, 256.0 ]
+angles                         [ 0.0, 54.999992, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75076:0:18016"
+
+====80====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 3136.0, 6720.0, 256.0 ]
+angles                         [ 0.0, 220.000015, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75338:0:18043"
+
+====81====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 3264.0, 6720.0, 256.0 ]
+angles                         [ 0.0, 280.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75340:0:18016"
+
+====82====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "12"
+model                          resource_name:"models/props_tree/tree_oak_01.vmdl"
+vscripts                       ""
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         40.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1118
+origin                         [ 3712.0, 6720.0, 256.0 ]
+angles                         [ 0.0, 305.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75347:0:11723"
+
+====83====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 4416.0, 6720.0, 256.0 ]
+angles                         [ 0.0, 10.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75358:0:18016"
+
+====84====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 5120.0, 6720.0, 256.0 ]
+angles                         [ 0.0, 60.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75369:0:18016"
+
+====85====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 5568.0, 6720.0, 256.0 ]
+angles                         [ 0.0, 139.999985, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75376:0:18043"
+
+====86====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+model                          resource_name:"models/props_tree/tree_oak_01b.vmdl"
+skin                           "12"
+body                           "1"
+disableshadows                 0
+rendercolor                    [ 255, 255, 255 ]
+vscripts                       ""
+targetname                     ""
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         32.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1120
+origin                         [ 5696.0, 6720.0, 256.0 ]
+angles                         [ 0.0, 95.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75378:0:11831"
+
+====87====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 5824.0, 6720.0, 256.0 ]
+angles                         [ 0.0, 220.000015, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75380:0:18043"
+
+====88====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 3584.0, 6784.0, 256.0 ]
+angles                         [ 0.0, 104.999977, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75642:0:18043"
+
+====89====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 4224.0, 6784.0, 256.0 ]
+angles                         [ 0.0, 115.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75652:0:18016"
+
+====90====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 4608.0, 6784.0, 256.0 ]
+angles                         [ 0.0, 325.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75658:0:18016"
+
+====91====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 3072.0, 6848.0, 256.0 ]
+angles                         [ 0.0, 162.499954, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75931:0:18043"
+
+====92====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 3328.0, 6848.0, 256.0 ]
+angles                         [ 0.0, 352.5, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75935:0:18043"
+
+====93====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 4480.0, 6848.0, 256.0 ]
+angles                         [ 0.0, 4.999998, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75953:0:18016"
+
+====94====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 4736.0, 6848.0, 256.0 ]
+angles                         [ 0.0, 109.999977, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75957:0:18016"
+
+====95====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 4736.0, 6848.0, 260.0 ]
+angles                         [ 0.0, 109.999977, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75957:2:11268"
+
+====96====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 5312.0, 6848.0, 256.0 ]
+angles                         [ 0.0, 290.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75966:0:18043"
+
+====97====
+intensity                      1.5
+radius                         360.0
+lightcolor                     [ 253, 56, 72 ]
+target                         ""
+spawnflags                     1
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+vscripts                       ""
+targetname                     ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+classname                      "env_deferred_light_client_only"
+compile_source_id              888
+origin                         [ 5273.749023, 6765.970215, 384.0 ]
+angles                         [ 0.0, 50.000004, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75966:1:13005"
+
+====98====
+tint_cp_color                  [ 255, 255, 255 ]
+tint_cp                        -1
+data_cp_value                  [ 0.0, 0.0, 0.0 ]
+data_cp                        -1
+no_save                        false
+clientSideEntity               0
+show_in_fog                    false
+snapshot_mesh                  0
+targetname                     "[PR#]fx_fireflies001"
+vscripts                       ""
+showatnight                    "1"
+showatday                      "0"
+dotaworldtype                  "0"
+cpoint7_parent                 0
+cpoint6_parent                 0
+cpoint5_parent                 0
+cpoint4_parent                 0
+cpoint3_parent                 0
+cpoint2_parent                 0
+cpoint1_parent                 0
+cpoint63                       ""
+cpoint62                       ""
+cpoint61                       ""
+cpoint60                       ""
+cpoint59                       ""
+cpoint58                       ""
+cpoint57                       ""
+cpoint56                       ""
+cpoint55                       ""
+cpoint54                       ""
+cpoint53                       ""
+cpoint52                       ""
+cpoint51                       ""
+cpoint50                       ""
+cpoint49                       ""
+cpoint48                       ""
+cpoint47                       ""
+cpoint46                       ""
+cpoint45                       ""
+cpoint44                       ""
+cpoint43                       ""
+cpoint42                       ""
+cpoint41                       ""
+cpoint40                       ""
+cpoint39                       ""
+cpoint38                       ""
+cpoint37                       ""
+cpoint36                       ""
+cpoint35                       ""
+cpoint34                       ""
+cpoint33                       ""
+cpoint32                       ""
+cpoint31                       ""
+cpoint30                       ""
+cpoint29                       ""
+cpoint28                       ""
+cpoint27                       ""
+cpoint26                       ""
+cpoint25                       ""
+cpoint24                       ""
+cpoint23                       ""
+cpoint22                       ""
+cpoint21                       ""
+cpoint20                       ""
+cpoint19                       ""
+cpoint18                       ""
+cpoint17                       ""
+cpoint16                       ""
+cpoint15                       ""
+cpoint14                       ""
+cpoint13                       ""
+cpoint12                       ""
+cpoint11                       ""
+cpoint10                       ""
+cpoint9                        ""
+cpoint8                        ""
+cpoint7                        ""
+cpoint6                        ""
+cpoint5                        ""
+cpoint4                        ""
+cpoint3                        ""
+cpoint2                        ""
+cpoint1                        ""
+snapshot_file                  resource_name:""
+start_active                   true
+effect_name                    resource_name:"particles/world_creature_fx/fireflies_dire.vpcf"
+useLocalOffset                 false
+local.angles                   [ 0.0, 0.0, 0.0 ]
+local.origin                   [ 0.0, 0.0, 0.0 ]
+parentAttachmentName           ""
+parentname                     ""
+cpoint0                        ""
+local.scales                   [ 0.0, 0.0, 0.0 ]
+show_during_dynamic_weather    "0"
+classname                      "dota_world_particle_system"
+aggregate                      false
+compile_source_id              1260
+origin                         [ 5312.0, 6848.0, 260.0 ]
+angles                         [ 0.0, 290.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75966:2:11268"
+
+====99====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 5440.0, 6848.0, 256.0 ]
+angles                         [ 0.0, 325.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75968:0:18016"
+
+====100====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 5568.0, 6848.0, 256.0 ]
+angles                         [ 0.0, 25.000002, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75970:0:18016"
+
+====101====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree004.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         64.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1121
+origin                         [ 5696.0, 6848.0, 256.0 ]
+angles                         [ 0.0, 109.999977, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75972:0:18016"
+
+====102====
+add_modifier                   ""
+add_attribute                  ""
+tree_shake_strength_override   -1.0
+always_use_showcase_tree       false
+targetname                     ""
+vscripts                       ""
+rendercolor                    [ 255, 255, 255 ]
+disableshadows                 0
+body                           "1"
+skin                           "0"
+model                          resource_name:"models/props_tree/dire_tree007.vmdl"
+ambientfx                      resource_name:""
+particle_tint_color            [ 255, 255, 255 ]
+grass_exclusion_radius         84.0
+bodygroups                     ""
+classname                      "ent_dota_tree"
+expand_render_bounds_to_include_cloth false
+compile_source_id              1123
+origin                         [ 5824.0, 6848.0, 256.0 ]
+angles                         [ 0.0, 10.0, 0.0 ]
+scales                         [ 1.0, 1.0, 1.0 ]
+hammerUniqueId                 "75974:0:18043"
+

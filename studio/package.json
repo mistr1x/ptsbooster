@@ -1,0 +1,1 @@
+{"name":"tempo-studio","version":"2.0.0","main":"main.js","scripts":{"start":"electron .","test":"node --test test.js features.test.js"},"devDependencies":{"electron":"^42.11.18"},"dependencies":{"cheerio":"^1.2.0","koffi":"^3.5.1","sharp":"^0.35.6","sherpa-onnx-node":"1.12.20","sherpa-onnx-win-x64":"1.12.20"}}

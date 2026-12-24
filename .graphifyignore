@@ -1,0 +1,14 @@
+build/
+dist/
+release/
+perf/
+studio/app/
+studio/assets/
+studio/runtime/
+studio/vrf/
+studio/workfiles/
+studio/mapdata/
+studio/node_modules/
+studio/native/target/
+rust-app/target/
+graphify-out/

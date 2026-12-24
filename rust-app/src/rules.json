@@ -1,0 +1,130 @@
+{
+  "rules": [
+    [
+      "уклонение",
+      9,
+      "phantom_assassin windrunner brewmaster",
+      "serrated_shiv enhancement_alert"
+    ],
+    [
+      "восстановление здоровья",
+      7,
+      "huskar alchemist necrolyte morphling dazzle oracle enchantress omniknight abaddon io wisp chen witch_doctor warlock undying lifestealer life_stealer timber_shredder",
+      "vile_phial mind_breaker enhancement_alert"
+    ],
+    [
+      "опасная пассивка",
+      7,
+      "bristleback spectre huskar viper tidehunter centaur",
+      "serrated_shiv prophets_pendulum enhancement_brawny"
+    ],
+    [
+      "иллюзии и призывы",
+      7,
+      "phantom_lancer naga_siren chaos_knight terrorblade broodmother meepo lycan beastmaster furion",
+      "gunpowder_gauntlets defiant_shell enhancement_quickened"
+    ],
+    [
+      "направленный контроль",
+      8,
+      "doom_bringer legion_commander bane shadow_shaman lion batrider beastmaster bloodseeker",
+      "mind_breaker safety_bubble enhancement_brawny"
+    ],
+    [
+      "магический урон",
+      5,
+      "zuus lina lion skywrath_mage invoker leshrac tinker pugna phoenix queenofpain ancient_apparition",
+      "dandelion_amulet safety_bubble prophets_pendulum enhancement_brawny"
+    ],
+    [
+      "мобильность",
+      5,
+      "storm_spirit ember_spirit void_spirit puck antimage queenofpain morphling weaver faceless_void",
+      "mind_breaker enhancement_fleetfooted enhancement_nimble"
+    ],
+    [
+      "физический урон",
+      4,
+      "ursa troll_warlord drow_ranger sniper templar_assassin slardar phantom_assassin clinkz",
+      "defiant_shell safety_bubble enhancement_quickened enhancement_brawny"
+    ],
+    [
+      "контроль",
+      5,
+      "axe centaur sand_king magnataur earthshaker enigma tidehunter tiny silencer",
+      "prophets_pendulum safety_bubble enhancement_brawny"
+    ],
+    [
+      "сильное замедление",
+      4,
+      "venomancer viper jakiro crystal_maiden",
+      "enhancement_nimble enhancement_fleetfooted safety_bubble"
+    ]
+  ],
+  "openings": {
+    "pudge": [
+      "meat_hook",
+      "Держись за крипом. Дождись хука."
+    ],
+    "axe": [
+      "berserkers_call",
+      "Не подходи к пачке. Жди крика Акса."
+    ],
+    "lion": [
+      "impale",
+      "Встань сбоку. Дождись шипов Лиона."
+    ],
+    "lina": [
+      "light_strike_array",
+      "Двигайся поперёк линии. Жди стана Лины."
+    ],
+    "crystal_maiden": [
+      "frostbite",
+      "Не сближайся до обморожения."
+    ],
+    "juggernaut": [
+      "blade_fury",
+      "Держи дистанцию до конца вращения."
+    ],
+    "witch_doctor": [
+      "paralyzing_cask",
+      "Отойди от союзника. Дождись банки."
+    ],
+    "vengefulspirit": [
+      "magic_missile",
+      "Не выходи первым. Дождись стана Венги."
+    ],
+    "slark": [
+      "pounce",
+      "Сохрани дистанцию до прыжка Сларка."
+    ],
+    "mirana": [
+      "arrow",
+      "Стой за крипом до стрелы."
+    ],
+    "earthshaker": [
+      "fissure",
+      "Не заходи в узкий проход до фиссуры."
+    ],
+    "sven": [
+      "storm_bolt",
+      "Разойдитесь. Дождись стана Свена."
+    ]
+  },
+  "plans": [
+    "power_treads maelstrom manta black_king_bar butterfly",
+    "power_treads cyclone black_king_bar ultimate_scepter shivas_guard",
+    "phase_boots blink blade_mail black_king_bar shivas_guard",
+    "arcane_boots force_staff glimmer_cape blink lotus_orb",
+    "arcane_boots glimmer_cape force_staff guardian_greaves lotus_orb"
+  ],
+  "builds": {
+    "slark": "power_treads diffusal_blade ultimate_scepter black_king_bar skadi",
+    "juggernaut": "phase_boots bfury manta basher butterfly",
+    "antimage": "power_treads bfury manta skadi butterfly",
+    "phantom_assassin": "power_treads bfury desolator black_king_bar basher",
+    "drow_ranger": "power_treads dragon_lance manta hurricane_pike butterfly",
+    "axe": "phase_boots blade_mail blink black_king_bar heart",
+    "pudge": "phase_boots blink ultimate_scepter black_king_bar shivas_guard"
+  }
+}

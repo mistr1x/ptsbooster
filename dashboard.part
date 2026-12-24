@@ -1,0 +1,44 @@
+heroart=Image.open(base/'jug.png').convert('RGBA').resize((530,530),Image.Resampling.LANCZOS)
+def bannerimage(width):
+    img=Image.new('RGBA',(width,170))
+    draw=ImageDraw.Draw(img)
+    for x in range(width):
+        v=x/width
+        draw.line((x,0,x,170),fill=(28+int(125*v**3),30+int(18*v),40+int(31*v)))
+    for x in range(width-390,width+50,43):
+        draw.line((x,170,x+110,0),fill='#923950',width=2)
+    img.alpha_composite(heroart,(width-435,-20))
+    mask=Image.new('L',img.size);ImageDraw.Draw(mask).rounded_rectangle((0,0,width-1,169),radius=20,fill=255);img.putalpha(mask)
+    return ImageTk.PhotoImage(img)
+banner=tk.Canvas(live,height=170,bg=bg,highlightthickness=0);banner.pack(fill='x',padx=15,pady=(14,6))
+art=banner.create_image(0,0,anchor='nw')
+def resize(e):
+    banner.photo=bannerimage(e.width);banner.itemconfigure(art,image=banner.photo)
+banner.bind('<Configure>',resize)
+banner.create_text(26,30,text='●   DOTA 2     /     ТРЕНЕР В МАТЧЕ',anchor='w',font=('Segoe UI',10,'bold'),fill='#ff9178')
+class BannerText:
+    def __init__(self,y,s,size,c):
+        self.id=banner.create_text(25,y,text=s,font=('Segoe UI',size,'bold'),anchor='w',fill=c)
+    def config(self,**kw):banner.itemconfigure(self.id,**kw)
+headline=BannerText(75,'Готов к игре',23,white)
+stats=BannerText(128,'Запусти Dota 2 или нажми «Демо», чтобы увидеть подсказки',11,'#d7cbd4')
+def card(p,heading,accent):
+    box=ct.CTkFrame(p,fg_color=panel,corner_radius=16)
+    box.pack(side='left',fill='both',expand=True,padx=5)
+    ct.CTkLabel(box,text=heading,text_color=accent,font=('Segoe UI',13,'bold')).pack(anchor='w',padx=20,pady=(12,0))
+    return box
+cards=tk.Frame(live,bg=bg,height=157);cards.pack(fill='x',padx=10,pady=6);cards.pack_propagate(False)
+left=card(cards,'◆    СОВЕТ ТРЕНЕРА','#ff776c')
+right=card(cards,'◈    СЛЕДУЮЩАЯ ПОКУПКА','#efbe70')
+tip=tk.Label(left,text='Жду данные матча',font=('Segoe UI',15,'bold'),bg=panel,fg=white,wraplength=415,justify='left',anchor='w',width=33);tip.pack(padx=18,pady=10,fill='x')
+shop=tk.Label(right,text='Сборка по роли',font=('Segoe UI',12,'bold'),bg=panel,fg=white,anchor='w',width=46);shop.pack(padx=18,pady=3,fill='x')
+strip=tk.Frame(right,bg=panel);strip.pack(anchor='w',padx=18,pady=5)
+pics={p.stem:ImageTk.PhotoImage(Image.open(p).resize((58,42),Image.Resampling.LANCZOS)) for p in (base/'icons').glob('*.png')}
+def icons(keys):
+    for w in strip.winfo_children():w.destroy()
+    for k in keys[:6]:
+        tk.Label(strip,image=pics.get(k),text=items[k].get('dname',k)[:10],bg='#282b34',fg=white,borderwidth=0).pack(side='left',padx=(0,8))
+icons(plans[0].split())
+skills=label(live,'Способности появятся после выбора героя',10,'#9da6b6')
+label(live,'Ход матча',14)
+log=area(live);show(log,'Здесь появятся события матча и советы с отметками времени.')

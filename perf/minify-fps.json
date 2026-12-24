@@ -1,0 +1,20 @@
+{
+  "apply_for_all": false,
+  "community_auto_refresh_catalogue": true,
+  "d2pfx_auto_refresh_catalogue": true,
+  "d2pfx_filter_anime": false,
+  "d2pfx_filter_nsfw": true,
+  "fix_options": false,
+  "locale": "en",
+  "modconf": {},
+  "non_chunked_vpk": false,
+  "opt_into_rcs": false,
+  "opt_out_vpk_metadata": false,
+  "output_locale": "russian",
+  "output_path": "D:\\SteamLibrary\\steamapps\\common\\dota 2 beta\\game\\dota_dutch",
+  "patch_on_launch": false,
+  "steam_id": "931081735",
+  "steam_library": "D:\\SteamLibrary",
+  "steam_root": "C:\\Program Files (x86)\\Steam",
+  "theme": "dark"
+}
